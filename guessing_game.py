@@ -17,4 +17,3 @@ while attempts < 3:
 
 if attempts == 3 and guess != exact_number:
     print(f"You lose the game. The correct number was {exact_number}.")
-    
